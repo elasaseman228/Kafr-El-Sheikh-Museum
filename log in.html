@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login | Kafr El Sheikh Museum</title>
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+     flex-direction: column;
+      background-color: #5c2723;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      color: #e0e0e0;
+      font-size: 1.2rem;
+    }
+
+    .login-box {
+      background-color: #E2D7C4;
+      padding: 35px 30px;
+      border-radius: 12px; 
+      width: 300px;
+      text-align: center;
+      border: 1px solid #2c2c2c;
+      margin: auto;
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      color: #5c2723;
+    }
+
+    p {
+      margin: 0 0 25px;
+      font-size: 1.2rem;
+      color: #5c2723;
+      font-weight: 700;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      background-color: #fcfafa;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      color: #090909;
+      box-sizing: border-box;
+      outline: none;
+      font-weight: 500;
+    }
+
+    input:focus {
+      border-color: #0c0c0c;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(to right,#bf953f,#fcf6ba, #b38728, #fbf5b7,#aa771c );
+      color: #121212;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #b38f48;
+    }
+    nav{
+      width: 98%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #5c2723;
+      color: #E2D7C4;
+      height: 60px;
+      padding: 10px; 
+      margin: 5px;
+      box-sizing: border-box;
+      border-bottom: 1px solid #5c2723;
+      font-weight: 600;
+    }
+    nav h3{
+      color: #E2D7C4;
+      margin: 0;
+    }
+    nav ul{
+      display: flex;
+      gap: 45px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    nav a{
+      color: #E2D7C4;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+ <nav>
+        <pre>
+     <h3 style="font-size:1.2rem; font-weight: 600; " >       Kafr El-Sheikh
+          Museum</h3>
+        </pre>
+        <ul>
+            <li>
+                <a href="museum/index.html">Home</a>
+            </li>
+            <li>
+                <a href="media1.html">Our Artifacts</a>
+            </li>
+            <li>
+                <a href="visitor.html">Visitor's Guide</a>
+            </li>
+            <li>
+                <a href="register.html">Register</a>
+            </li>
+            <li>
+                <a href="log in.html">Log In</a>
+            </li>
+            <li>
+                <a href="museum/about.html">About Us</a>
+            </li>
+        </ul>
+    </nav>
+
+  <div class="login-box">
+    <h2 style="font-size: 1.4rem; font-weight: 900;">Kafr El Sheikh Museum</h2>
+    <p>Sign In</p>
+
+    <form>
+      <input type="text" placeholder="Username" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit" style="font-size: 1.2rem;">Login</button>
+    </form>
+  </div>
+
+</body>
+</html>

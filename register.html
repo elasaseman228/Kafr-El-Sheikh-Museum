@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register | Kafr El-Sheikh Museum</title>
+  <style>
+    body { font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; 
+    background: #5c2723;
+    display: flex;  
+    flex-direction: column; 
+    align-items: center; 
+    font-size: 1.2rem;
+  }
+    form { background: #E2D7C4; 
+      padding: 24px; 
+      border-radius: 10px; 
+      width: 340px;
+      margin: 30px 0; 
+      display:flex ; 
+      flex-direction: column; 
+      gap: 10px; 
+      border-top: 4px solid #5c2723;}
+    form h2,form h3 { 
+      margin: 0 0 6px; 
+      text-align: center; 
+      color: #5c2723; }
+    input, select, button { 
+      padding: 10px; 
+      border: 1px solid #ccc;
+      border-radius: 6px; 
+      font-size: 1.2rem; }
+    button { 
+      background: linear-gradient(to right,#bf953f,#fcf6ba, #b38728, #fbf5b7,#aa771c );
+      color: #090909; 
+      border: none; 
+      cursor: pointer; 
+      font-weight: bold; }
+       nav{
+      width: 98%; 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center;
+      background-color: #5c2723; 
+      color: #E2D7C4; 
+      height: 60px; 
+      padding: 10px; 
+      margin: 5px;
+      box-sizing: border-box; 
+      border-bottom: 1px solid #5c2723;
+       }
+       nav h3{
+        color:#E2D7C4 ; 
+        margin: 0;
+        font-weight: 600;
+       }
+       nav ul{
+        display: flex; gap: 45px; 
+        list-style: none; 
+        margin: 0; 
+        padding: 0;
+        font-weight: 600;
+       }
+       nav a{
+        color:#E2D7C4 ; 
+        text-decoration: none;
+       }
+
+  </style>
+</head>
+<body>
+  <nav>
+        <pre>
+     <h3 style="font-size:1.2rem; font-weight: 600; ">       Kafr El-Sheikh
+          Museum</h3>
+        </pre>
+        <ul>
+            <li>
+                <a href="museum/index.html">Home</a>
+            </li>
+            <li>
+                <a href="media1.html">Our Artifacts</a>
+            </li>
+            <li>
+                <a href="visitor.html">Visitor's Guide</a>
+            </li>
+            <li>
+                <a href="register.html">Register</a>
+            </li>
+            <li>
+                <a href="log in.html">Log In</a>
+            </li>
+            <li>
+                <a href="museum/about.html">About Us</a>
+            </li>
+        </ul>
+    </nav>
+  
+  <form id="registerForm">
+  <h2 style="font-size: 1.4rem; font-weight: 700;">Register</h2>
+    <h3 style="font-weight: 900;">Kafr El-Sheikh Museum</h3>
+    <input type="text" name="full_name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+
+    <select name="nationality" required>
+      <option value="" disabled selected>Nationality</option>
+      <option value="egyptian">Egyptian</option>
+      <option value="foreigner">Foreigner</option>
+    </select>
+
+    <input type="text" name="national_id" placeholder="National ID / Passport" required>
+    <input type="number" name="age" placeholder="Age" min="1" max="120" required>
+
+    <select name="gender" required>
+      <option value="" disabled selected>Gender</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+    </select>
+
+    <input type="password" name="password" placeholder="Password (min 8 chars)" minlength="8" required>
+
+    <button type="submit" style="font-size: 1.2rem;">Register</button>
+  </form>
+
+</body>
+</html>

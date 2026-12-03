@@ -1,0 +1,84 @@
+body{
+    color:#E2D7C4;
+    background-color: #5c2723;
+    font-family  :Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+table {
+    border-style: groove; 
+    border-image: linear-gradient(to right,#bf953f,#fcf6ba, #b38728, #fbf5b7,#aa771c ) 1;  
+    width: 90%;
+    height: 100%;
+    margin: 0 auto;
+    border: 3;
+}
+caption{
+    color: #E2D7C4;
+}
+hr{
+    height: 0.5px;
+    border-image:linear-gradient(to right,#bf953f,#fcf6ba, #b38728, #fbf5b7,#aa771c ) 1;
+}
+button{
+    background-image:linear-gradient(to right,#bf953f,#fcf6ba, #b38728, #fbf5b7,#aa771c ) 1 ;
+    color:#E2D7C4;
+     
+}
+td{
+    border-left: none;
+    border-right: none;
+    vertical-align: middle;
+    text-align: center;
+}
+img{
+    box-shadow:0 4px 20px rgba(255, 255 , 255, 0.2);
+    width: 500px;
+    height: 500px;
+}
+div{
+    background-color: #E2D7C4;
+    width: 90%;
+    border-radius:5px;
+    padding: 20px;
+    margin: 20px;
+    color: #5c2723;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#5c2723 ;
+    color: #E2D7C4;
+    height: 60px;
+    font-size: 1.2rem;
+    width: 98%;
+    font-weight: 600;
+    padding: 10px; 
+    margin: 5px;
+}
+nav ul{
+    display: flex;
+    gap: 45px;
+    list-style: none;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+nav a{
+    color:#E2D7C4 ;
+    text-decoration: none;
+ }
+h1{
+    font-weight: 900;
+    font-size: 2rem;
+ }
+h2{
+    font-weight: 800;
+    font-size: 1.8rem;
+ }
+h3{
+    font-weight: 700;
+    font-size: 1.6rem;
+ }
+p{
+    font-weight: 500;
+    font-size: 1.2rem;
+ }

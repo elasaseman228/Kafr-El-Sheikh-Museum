@@ -87,30 +87,46 @@ nav ul{
     height: 0.5px;
     border-image:linear-gradient(to right,#bf953f,#fcf6ba, #b38728, #fbf5b7,#aa771c ) 1;
 }
+* { box-sizing: border-box; }
+body { line-height: 1.6; }
+nav { box-sizing: border-box; min-height: 72px; height: auto; flex-wrap: wrap; gap: 12px; padding: 12px clamp(16px, 3vw, 36px); margin: 0; }
+nav ul { flex-wrap: wrap; justify-content: center; gap: clamp(12px, 2vw, 28px); margin: 0; padding: 0; }
+nav a { display: inline-block; padding: 8px 0; }
+
+nav a:focus-visible { outline: 3px solid #fcf6ba; outline-offset: 3px; }
+body > center > table { width: min(92%, 1050px); height: auto; margin: 24px auto; border-spacing: 12px; border-radius: 14px; }
+body > center > table td { width: 50%; }
+body > center > table div { width: 100%; margin: 0; border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,.16); }
+body > center > table img { max-width: min(100%, 400px); height: auto; object-fit: cover; border-radius: 12px; }
+@media(max-width:760px) { nav { justify-content: center; } body > center > table { display: block; overflow-x: auto; } body > center > table td { min-width: 260px; } }
+/* Compact, aligned navigation shared by every page. */
+nav { width: 100%; min-height: 76px; height: auto; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px 24px; margin: 0; padding: 12px clamp(18px, 5vw, 64px); }
+nav .brand { display: block; flex: 0 0 auto; margin: 0; padding: 0; color: #E2D7C4; font-size: 1.2rem; font-weight: 700; line-height: 1.2; white-space: nowrap; }
+nav ul { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 6px clamp(14px, 2vw, 28px); margin: 0 0 0 auto; padding: 0; }
+nav li { margin: 0; }
+nav a { display: inline-block; padding: 9px 0; line-height: 1.2; white-space: nowrap; }
+@media (max-width: 760px) { nav { justify-content: center; } nav .brand { text-align: center; } nav ul { justify-content: center; margin: 0; gap: 4px 18px; } }
 </style>
 </head>
 
 <body>
        <nav>
-        <pre>
-     <h3 style="font-size:1.2rem; font-weight: 600; ">       Kafr El-Sheikh
-          Museum</h3>
-        </pre>
+        <span class="brand">Kafr El-Sheikh<br>Museum</span>
         <ul>
             <li>
-                <a href="../index.html">Home</a>
+                <a href="index.html">Home</a>
             </li>
             <li>
-                <a href="../media1.html">Our Artifacts</a>
+                <a href="media1.html">Our Artifacts</a>
             </li>
             <li>
-                <a href="../visitor.html">Visitor's Guide</a>
+                <a href="visitor.html">Visitor's Guide</a>
             </li>
             <li>
-                <a href="../register.html">Register</a>
+                <a href="register.html">Register</a>
             </li>
             <li>
-                <a href="../log in.html">Log In</a>
+                <a href="log in.html">Log In</a>
             </li>
             <li>
                 <a href="about.html">About Us</a>
@@ -129,7 +145,7 @@ nav ul{
      I am a first-year student at the faculty of Computers and  information Kafr El-Shikh university.<br>
      I designed the Media & Visitor's Guide pages. </p></div> 
    </td>
-<td><img src="eman.jpeg"width="400"height="400"></td>
+<td><img src="media/team photos/eman.jpeg"width="400"height="400"></td>
  </tr>
 </table> 
 <br>
@@ -140,7 +156,7 @@ nav ul{
           I am 18 years old.<br>
 I am a first-year student at the faculty of Computers and information Kafr El-Shikh university.<br>
 I designed the Register & Log In pages.</p></div>
- </td><td><img src="asmaa.jpeg"width="400"height="400"></td>
+ </td><td><img src="media/team photos/asmaa.jpeg"width="400"height="400"></td>
 </tr>
 </table>
     <br>
@@ -152,7 +168,7 @@ I designed the Register & Log In pages.</p></div>
  I am a first-year student at the faculty of Computers and information Kafr El-Shikh university.<br>
  I designed the Home & About Us pages.</p></div>
  </td>
- <td><img src="esraa.jpeg"width="400"height="400"></td>
+ <td><img src="media/team photos/esraa.jpeg"width="400"height="400"></td>
 </tr>
 </table></center>
 
